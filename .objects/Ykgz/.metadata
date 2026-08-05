@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Rpa Challenge",
+  "Type": "App",
+  "Id": "YkgzHawJq0GVX7Gn1JGh1Q",
+  "Reference": "I6Hh1Eh3TkOQ9Z1ab4tfCg/YkgzHawJq0GVX7Gn1JGh1Q",
+  "Created": "2026-08-04T21:54:01.0141596Z",
+  "Updated": "2026-08-04T21:54:01.0141596Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
