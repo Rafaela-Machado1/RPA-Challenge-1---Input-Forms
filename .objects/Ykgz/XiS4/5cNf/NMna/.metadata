@@ -1,0 +1,14 @@
+﻿{
+  "Name": "EmailAddressFirst NameC…",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "NMnaZditC0Wnaq2s3Idh-Q",
+  "Reference": "I6Hh1Eh3TkOQ9Z1ab4tfCg/NMnaZditC0Wnaq2s3Idh-Q",
+  "ParentRef": "I6Hh1Eh3TkOQ9Z1ab4tfCg/5cNfawcp-UGUv4ethGR-Kg",
+  "Created": "2026-08-05T14:07:01.4446091Z",
+  "Updated": "2026-08-05T14:07:01.4446091Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
